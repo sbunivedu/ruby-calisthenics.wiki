@@ -2,7 +2,10 @@ Tips for homework 1
 
 * Please make sure the run `git pull origin` on the master branch of your clone repo to update the rspec tests.
 * Part 1 Fun With Words and Strings
-    * Transform all strings to the same "format" can help identify anagrams: ` "Hello World!".downcase.chars.sort.join('') #=> " !dehllloorw"`
+    * Transform all strings to the same "format" can help identify anagrams: 
+    ```ruby
+    "Hello World!".downcase.chars.sort.join('') #=> " !dehllloorw"
+    ```
     * Add elements to array: 
 ```ruby
 ['one', 'two']<<'three' #=> ["one", "two", "three"]
