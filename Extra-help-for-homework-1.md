@@ -18,5 +18,7 @@ Please make sure the run `git pull origin` on the master branch of your clone re
     [['Me', 'P'], ['You', 'S']].first.kind_of?(Array) #=> true
     ```
     * To raise/throw an exception with a custom message you can use:
-    `raise NoSuchStrategyError, "Strategy must be one of R,P,S"`
+    ```ruby
+    raise NoSuchStrategyError, "Strategy must be one of R,P,S"
+    ```
 * Part 4 is challenging, but you can find many solutions posted online. Don't just copy and paste the solutions; try to understand them. Here is [one](http://www.richardshin.com/attr_accessor_with_history/) with a good explanation.
