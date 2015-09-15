@@ -2,6 +2,7 @@
 
 Please make sure the run `git pull origin` on the master branch of your clone repo to update the rspec tests.
 ## Part 1 Fun With Words and Strings
+
     * Transform all strings to the same "format" can help identify anagrams: 
     ```ruby
     "Hello World!".downcase.chars.sort.join('') #=> " !dehllloorw"
@@ -12,6 +13,7 @@ Please make sure the run `git pull origin` on the master branch of your clone re
     ['one', 'two'].push('three') #=> ["one", "two", "three"]
     ```
 ## Part 3 Rock-Paper-Scissors
+
     * A player with a strategy, e.g. `['Me', 'P']`, can be treated as a tournament. The winner is the player it self. To test the case you can use `kind_of?` method:
     ```ruby
     ['Me', 'P'].first.kind_of?(Array) #=> false
